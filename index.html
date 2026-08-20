@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uttara Electric House | Serving Since 1987</title>
+    
+    <!-- Professional Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         HEADER & NAVIGATION
+    =========================================== -->
+    <header class="site-header">
+        <!-- Top Branding Area -->
+        <div class="header-top">
+            <div class="brand-identity">
+                <img src="assets/images/logo.png" alt="Uttara Electric House Logo" class="brand-logo">
+            </div>
+        </div>
+
+        <!-- Navigation Area -->
+        <div class="header-bottom">
+            <div class="header-nav-row">
+                
+                <!-- Left Empty Space (for grid balance) -->
+                <div class="nav-spacer nav-left"></div>
+                
+                <!-- Center Navigation -->
+                <nav class="main-nav" id="nav-container">
+                    <ul>
+                        <li><a href="index.html" class="nav-active">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="water-plumbing.html">Water & Plumbing</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Right CTA Button -->
+                <div class="nav-spacer nav-right">
+                    <button class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                    <a href="tel:01538-332978" class="btn-header-call">CALL US NOW</a>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Keeps --header-height synced to the header's real rendered height,
+         so the hero is never hidden behind it. -->
+    <script>
+        (function () {
+            var header = document.querySelector('.site-header');
+            if (!header) { return; }
+            function syncHeaderHeight() {
+                document.documentElement.style.setProperty('--header-height', header.offsetHeight + 'px');
+            }
+            syncHeaderHeight();
+            window.addEventListener('resize', syncHeaderHeight);
+            var logo = header.querySelector('.brand-logo');
+            if (logo) {
+                if (logo.complete) {
+                    syncHeaderHeight();
+                } else {
+                    logo.addEventListener('load', syncHeaderHeight);
+                }
+            }
+        })();
+    </script>
+
+    <!-- ==========================================
+         SECTION 1: HERO
+    =========================================== -->
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-badge fade-up delay-1">
+                    Uttara Electric House <span class="badge-separator">|</span> Serving Customers Since 1987
+                </div>
+                <h2 class="hero-title fade-up delay-2">
+                    Precision Electrical Systems, Motor Overhauls & Water Management Engineering
+                </h2>
+                <p class="hero-text fade-up delay-3">
+                    Direct technical solutions for residential homes, commercial properties, and industrial workshops backed by 39+ years of field experience.
+                </p>
+                <div class="hero-actions fade-up delay-4">
+                    <a href="services.html" class="btn btn-primary">Explore Service Offerings</a>
+                    <a href="contact.html" class="btn btn-secondary">Consult a Specialist</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 2: QUICK OVERVIEW
+        =========================================== -->
+        <section class="section quick-overview fade-in-scroll">
+            <div class="container">
+                <h2 class="section-title text-center">Everything You Need From One Experienced Electrical & Technical Partner</h2>
+                <div class="grid-cards grid-6">
+                    <div class="card card-hover">
+                        <div class="card-icon">⚡</div>
+                        <h3>Electrical Infrastructure</h3>
+                        <p>Certified distribution board (DB) wiring, load balancing up to 415V, high-grade circuit protection (MCB/MCCB), and fault isolation.</p>
+                    </div>
+                    <div class="card card-hover">
+                        <div class="card-icon">⚙️</div>
+                        <h3>Motors & Pumping Assemblies</h3>
+                        <p>High-efficiency single-phase (230V) and three-phase (400V) motor overhauls, S1 continuous-duty submersible pumps, and precision bearing replacements.</p>
+                    </div>
+                    <div class="card card-hover">
+                        <div class="card-icon">💧</div>
+                        <h3>Water & Hydro-Plumbing</h3>
+                        <p>High-pressure booster system installation, pipework leak detection, and automatic water-level controller integration.</p>
+                    </div>
+                    <div class="card card-hover">
+                        <div class="card-icon">☀️</div>
+                        <h3>Solar Energy Systems</h3>
+                        <p>High-yield N-Type TopCon & Monocrystalline PV module arrays paired with 98% efficiency MPPT solar charge controllers.</p>
+                    </div>
+                    <div class="card card-hover">
+                        <div class="card-icon">🔋</div>
+                        <h3>Battery & Energy Storage</h3>
+                        <p>Deep-cycle LiFePO4 (4,000+ cycle life @ 80% DoD) and industrial tubular lead-acid bank deployment.</p>
+                    </div>
+                    <div class="card card-hover">
+                        <div class="card-icon">🔄</div>
+                        <h3>Inverters & Pure Sine IPS</h3>
+                        <p>Seamless zero-transfer-time backup systems for uninterrupted residential and commercial power.</p>
+                    </div>
+                    <div class="card card-hover">
+                        <div class="card-icon">❄️</div>
+                        <h3>HVAC & Heavy Machinery</h3>
+                        <p>Industrial AC drive servicing, air compressor diagnostics, and thermal overload protection setup.</p>
+                    </div>
+                    <div class="card card-hover">
+                        <div class="card-icon">🏭</div>
+                        <h3>Industrial Automation</h3>
+                        <p>PLC programming, magnetic contactor wiring, and customized motor starter panel fabrication.</p>
+                    </div>
+                    <div class="card card-hover">
+                        <div class="card-icon">🔧</div>
+                        <h3>Component Repair & Diagnostics</h3>
+                        <p>Bench testing for capacitors, armature rewinding, and full-spectrum electrical troubleshooting.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 3: ABOUT US PREVIEW
+        =========================================== -->
+        <section id="about-preview" class="section bg-light fade-in-scroll">
+            <div class="container split-layout">
+                <div class="split-content">
+                    <h2 class="section-title">Serving Customers Since 1987</h2>
+                    <p class="section-text">Engineering-First Approach: Evaluating root causes from voltage drops to mechanical friction.</p>
+                    <p class="section-text">Transparent upfront estimates provided prior to work.</p>
+                    <a href="about.html" class="btn btn-primary mt-4">LEARN MORE ABOUT US</a>
+                </div>
+                <div class="split-image">
+                    <img src="assets/images/business-1.jpg" alt="Uttara Electric House">
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 4: WHAT WE SPECIALIZE IN
+        =========================================== -->
+        <section id="specializations" class="section fade-in-scroll">
+            <div class="container">
+                <h2 class="section-title text-center">What We Specialize In</h2>
+                <div class="grid-cards grid-3">
+                    <div class="card highlight-card">
+                        <div class="card-icon">🔌</div>
+                        <h3>Electrical & Submersible Motors</h3>
+                    </div>
+                    <div class="card highlight-card">
+                        <div class="card-icon">💦</div>
+                        <h3>Water Pumps & Compressors</h3>
+                    </div>
+                    <div class="card highlight-card">
+                        <div class="card-icon">⚙️</div>
+                        <h3>Motor Automation & Components</h3>
+                    </div>
+                    <div class="card highlight-card">
+                        <div class="card-icon">☀️</div>
+                        <h3>Solar Energy Systems</h3>
+                    </div>
+                    <div class="card highlight-card">
+                        <div class="card-icon">🔋</div>
+                        <h3>Battery & Power Storage</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 6: SERVICES OVERVIEW
+        =========================================== -->
+        <section id="services-overview" class="section fade-in-scroll">
+            <div class="container">
+                <h2 class="section-title text-center">Solutions for Homes, Businesses & Industry</h2>
+                <div class="grid-cards grid-3">
+                    <div class="service-column card">
+                        <h3 class="service-heading">🏠 Residential</h3>
+                        <ul class="service-list">
+                            <li>Home wiring & rewiring</li>
+                            <li>DB box services</li>
+                            <li>PFI-related solutions</li>
+                            <li>AC & appliance services</li>
+                            <li>Electrical troubleshooting</li>
+                            <li>Pump & submersible solutions</li>
+                            <li>Water & plumbing services</li>
+                            <li>Solar panel installation</li>
+                            <li>Solar system maintenance</li>
+                            <li>Battery backup systems (IPS/UPS)</li>
+                            <li>Energy storage solutions</li>
+                        </ul>
+                    </div>
+                    <div class="service-column card">
+                        <h3 class="service-heading">🏢 Commercial & Office</h3>
+                        <ul class="service-list">
+                            <li>Office electrical solutions</li>
+                            <li>Electrical maintenance</li>
+                            <li>Equipment installation</li>
+                            <li>Electrical troubleshooting</li>
+                            <li>Technical support</li>
+                            <li>Power management solutions</li>
+                            <li>Commercial solar systems</li>
+                            <li>Inverter installation & maintenance</li>
+                            <li>Energy efficiency solutions</li>
+                        </ul>
+                    </div>
+                    <div class="service-column card">
+                        <h3 class="service-heading">🏭 Industrial</h3>
+                        <ul class="service-list">
+                            <li>Industrial electrical solutions</li>
+                            <li>Three-phase motor automation</li>
+                            <li>Motor control & modification</li>
+                            <li>Equipment repair & maintenance</li>
+                            <li>Air compressor services</li>
+                            <li>Control panel solutions</li>
+                            <li>Industrial solar systems</li>
+                            <li>Large-scale energy storage</li>
+                            <li>Power distribution upgrades</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 7: WATER & PLUMBING FEATURE
+        =========================================== -->
+        <section id="water-feature" class="section section-water bg-light fade-in-scroll">
+            <div class="container split-layout reverse">
+                <div class="split-content">
+                    <h2 class="section-title">Water & Plumbing Solutions for Your Home</h2>
+                    <p class="section-text">We understand that water issues can disrupt your daily life. Uttara Electric House provides practical help for residential water-related needs, including:</p>
+                    <ul class="feature-list">
+                        <li>Water supply & flow problems</li>
+                        <li>Water-pressure issues</li>
+                        <li>Water pumps & submersible systems</li>
+                        <li>Residential water systems</li>
+                        <li>General plumbing-related solutions</li>
+                        <li>System installation and maintenance</li>
+                    </ul>
+                    <a href="water-plumbing.html" class="btn btn-primary mt-4">EXPLORE WATER & PLUMBING</a>
+                </div>
+                <div class="split-image">
+                    <img src="assets/images/water-system.jpg" alt="Water system solutions">
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 8: WHY CHOOSE US
+        =========================================== -->
+        <section id="why-choose-us" class="section fade-in-scroll">
+            <div class="container">
+                <h2 class="section-title text-center">Why Uttara Electric House?</h2>
+                <div class="grid-cards grid-3">
+                    <div class="card text-center">
+                        <h4>Serving Since 1987</h4>
+                        <p>Decades of proven experience.</p>
+                    </div>
+                    <div class="card text-center">
+                        <h4>Motor & Pump Expertise</h4>
+                        <p>Strong specialization in electrical motors and pumps.</p>
+                    </div>
+                    <div class="card text-center">
+                        <h4>Practical Solutions</h4>
+                        <p>We work around customer requirements and real-world problems.</p>
+                    </div>
+                    <div class="card text-center">
+                        <h4>Residential to Industrial</h4>
+                        <p>Serving households, businesses, and industrial clients.</p>
+                    </div>
+                    <div class="card text-center">
+                        <h4>Repair & Modification</h4>
+                        <p>Repair, servicing, and modification where technically appropriate.</p>
+                    </div>
+                    <div class="card text-center">
+                        <h4>Wide Technical Range</h4>
+                        <p>Electrical, water, AC, plumbing-related, and industrial solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 9: OUR WORK / EXPERIENCE
+        =========================================== -->
+        <section id="portfolio" class="section bg-light fade-in-scroll">
+            <div class="container">
+                <h2 class="section-title text-center">Our Work & Experience</h2>
+                <p class="section-subtitle text-center">Real projects from our workshop and installations</p>
+                <div class="grid-cards grid-4 portfolio-grid">
+                    <div class="portfolio-item image-placeholder"><span>🔧 Motor Repair</span></div>
+                    <div class="portfolio-item image-placeholder"><span>⚡ Control Panel</span></div>
+                    <div class="portfolio-item image-placeholder"><span>💧 Water Pump</span></div>
+                    <div class="portfolio-item image-placeholder"><span>🏭 Industrial Work</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 10: PROBLEM / SOLUTION CTA
+        =========================================== -->
+        <section id="cta-problem" class="section section-cta text-center fade-in-scroll">
+            <div class="container">
+                <h2>Have an Electrical, Motor, Pump or Water Problem?</h2>
+                <p>Tell us what you're dealing with and we'll help you explore the right practical solution.</p>
+                <a href="contact.html" class="btn btn-primary mt-4">NEED A CONSULTATION</a>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 11: FAQ PREVIEW
+        =========================================== -->
+        <section id="faq-preview" class="section fade-in-scroll">
+            <div class="container container-sm">
+                <h2 class="section-title text-center">Frequently Asked Questions</h2>
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-question">What does Uttara Electric House specialize in? <span class="faq-icon">+</span></button>
+                        <div class="faq-answer"><p>We specialize in electrical motors, submersible motors, water pumps, industrial motor automation, and related electrical components. We also provide repair, servicing, and modification services.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Do you repair electrical motors? <span class="faq-icon">+</span></button>
+                        <div class="faq-answer"><p>Yes, we provide extensive repair, servicing, and modification for various types of electrical motors, including single-phase and three-phase motors.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Do you provide home wiring and rewiring? <span class="faq-icon">+</span></button>
+                        <div class="faq-answer"><p>Yes, we offer complete residential electrical services including home wiring, rewiring, DB box services, and electrical troubleshooting.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Do you provide water pump and submersible services? <span class="faq-icon">+</span></button>
+                        <div class="faq-answer"><p>Yes, we assist with water pump installation, submersible systems, servicing, and repair for residential and commercial applications.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Do you provide residential water and plumbing solutions? <span class="faq-icon">+</span></button>
+                        <div class="faq-answer"><p>Yes, we assist homeowners with water-pressure problems, water-flow issues, pump installations, and general household plumbing-related repairs.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Do you provide industrial motor automation? <span class="faq-icon">+</span></button>
+                        <div class="faq-answer"><p>Yes, we provide three-phase motor automation, motor control systems, modification services, and industrial electrical solutions.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 12: CONTACT CTA
+        =========================================== -->
+        <section id="contact-cta" class="section bg-light fade-in-scroll">
+            <div class="contact-cta-container">
+                <h2 class="contact-cta-title">Uttara Electric House</h2>
+                <p class="contact-cta-subtitle">Serving Customers Since 1987</p>
+                <p class="contact-cta-phone">+88 01538-332978</p>
+                <div class="contact-cta-buttons">
+                    <a href="tel:+8801538332978" class="btn btn-primary">CALL US NOW</a>
+                    <a href="#contact" class="btn btn-secondary-light">GET IN TOUCH</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         SECTION 13: FOOTER
+    =========================================== -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Uttara Electric House</h3>
+                    <p class="est">Serving Since 1987</p>
+                    <p class="footer-description">From electrical motors and pumps to residential and industrial solutions, we are your reliable technical partner.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="water-plumbing.html">Water & Plumbing</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <p><strong>Phone:</strong> <a href="tel:+8801538-332978">+8801538-332978</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:uttara.et.house@gmail.com">uttara.et.house@gmail.com</a></p>
+                    <p><strong>Address:</strong> [Address to come]</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Uttara Electric House. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript -->
+    <script src="js/language.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
